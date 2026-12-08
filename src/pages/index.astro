@@ -2,9 +2,6 @@
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import portrait from '../assets/anna-may-wong-1924.jpg';
-// The venue asks for its logo on all marketing materials. Their file is white for dark
-// backgrounds; this is the same artwork in our ink colour with a transparent background.
-import venueLogo from '../assets/dont-tell-mama-logo.png';
 
 // Alphabetical by last name, so the list doesn't rank anyone.
 const cast = [
@@ -18,18 +15,11 @@ const cast = [
   'Xiaoqing Zhang',
 ];
 
-const ticketsUrl = 'https://shows.donttellmamanyc.com/show/yellow-frosted-willow-a-new-musical-in-concert/';
-const venueMapUrl = 'https://www.google.com/maps/search/?api=1&query=Don%27t+Tell+Mama+343+W+46th+St+New+York+NY';
 // Public domain in the US (published 1924); credited anyway.
 const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong_1924.jpg';
 ---
 
 <Layout title="Yellow Frosted Willow: The Anna May Wong Musical">
-  <header class="topbar label">
-    <span>In concert</span>
-    <span>Nov 23 · NYC</span>
-  </header>
-
   <div class="hero">
     <figure class="print">
       <Image
@@ -64,20 +54,20 @@ const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong
   </div>
 
   <main class="content">
-    <section class="section" aria-labelledby="concert">
-      <h2 id="concert" class="label label--accent">In concert · One night only</h2>
-      <p class="date">Mon, Nov. 23<br />7pm</p>
-      <Image class="venue-logo" src={venueLogo} alt="Don't Tell Mama" width={400} />
-      <!-- One labelled line per fact, matching the postcard and poster. -->
-      <dl class="details">
-        <dt>Where</dt>
-        <dd>Don't Tell Mama, Brick Room<br /><a href={venueMapUrl}>343 W. 46th St</a></dd>
-        <dt>Doors</dt>
-        <dd>6:15pm</dd>
-        <dt>Cover</dt>
-        <dd>$25 + $20 minimum (2 drinks), <span class="nowrap">cash only</span></dd>
-      </dl>
-      <a class="button details__button" href={ticketsUrl}>Get tickets</a>
+    <section class="section" aria-labelledby="listen">
+      <h2 id="listen" class="label label--accent">Listen</h2>
+      <p class="song">“Anything I Dream”</p>
+      <iframe
+        class="soundcloud"
+        width="100%"
+        height="120"
+        scrolling="no"
+        frameborder="no"
+        allow="autoplay"
+        title="Anything I Dream — Yellow Frosted Willow on SoundCloud"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2452864284&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&visual=false&color=%23a8192a"
+      ></iframe>
+      <p class="muted small">Noi Nuria Maeshige · Live at Don&rsquo;t Tell Mama, Nov. 23, 2026</p>
     </section>
 
     <section class="section" aria-labelledby="story">
@@ -106,22 +96,6 @@ const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong
       <ul class="cast cast--single">
         <li>Minhui Lee</li>
       </ul>
-    </section>
-
-    <section class="section" aria-labelledby="listen">
-      <h2 id="listen" class="label label--accent">Listen</h2>
-      <p class="song">“Anything I Dream”</p>
-      <iframe
-        class="soundcloud"
-        width="100%"
-        height="120"
-        scrolling="no"
-        frameborder="no"
-        allow="autoplay"
-        title="Anything I Dream — Yellow Frosted Willow on SoundCloud"
-        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2452864284&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&visual=false&color=%23a8192a"
-      ></iframe>
-      <p class="muted small">Noi Nuria Maeshige · Live at Don&rsquo;t Tell Mama, Nov. 23, 2026</p>
     </section>
   </main>
 </Layout>
