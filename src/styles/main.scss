@@ -97,17 +97,6 @@ img {
 /* Hero
 /*
 /*****************************************************************************/
-.topbar {
-    display: flex;
-    justify-content: space-between;
-
-    max-width: 1040px;
-    margin: 0 auto;
-    padding: 22px 22px 0;
-
-    color: $muted;
-}
-
 .hero {
     max-width: 1040px;
     margin: 0 auto;
@@ -261,78 +250,6 @@ img {
     }
 }
 
-.date {
-    margin: 10px 0;
-
-    font-family: $display;
-    font-size: 40px;
-    line-height: 1;
-}
-
-.venue-logo {
-    display: block;
-    width: 160px;
-    height: auto;
-    margin: 14px 0 4px;
-}
-
-@media (min-width: $wide) {
-    .venue-logo {
-        width: 200px;
-    }
-}
-
-.details {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: baseline;
-    gap: 6px 16px;
-
-    margin: 18px 0 0;
-
-    dt {
-        color: $muted;
-        font-family: $sans;
-        font-weight: 600;
-        font-size: 11px;
-        letter-spacing: .14em;
-        text-transform: uppercase;
-    }
-
-    dd {
-        margin: 0;
-
-        font-size: 16px;
-        line-height: 1.4;
-    }
-}
-
-.details__button {
-    display: inline-block;
-    margin-top: 22px;
-}
-
-.button {
-    padding: 15px 18px;
-
-    background: $red;
-
-    color: #fff;
-    font-family: $sans;
-    font-weight: 600;
-    font-size: 13px;
-    letter-spacing: .12em;
-    text-decoration: none;
-    text-transform: uppercase;
-    white-space: nowrap;
-
-    &:hover {
-        background: $red-dark;
-
-        color: #fff;
-    }
-}
-
 .credits {
     color: $muted;
     font-family: $sans;
@@ -341,27 +258,6 @@ img {
     b {
         color: $ink;
         font-weight: 600;
-    }
-}
-
-.cast {
-    margin-top: 12px;
-
-    list-style: none;
-
-    li {
-        padding: 6px 0;
-
-        font-family: $display;
-        font-size: 24px;
-    }
-}
-
-@media (min-width: $wide) {
-    .cast {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        column-gap: 32px;
     }
 }
 
@@ -405,17 +301,4 @@ img {
     letter-spacing: .04em;
     text-transform: none;
     font-size: 13px;
-}
-
-/* "Music director & pianist" follows straight on from Featuring, so it sits closer. */
-.section.section--tight {
-    padding-top: 8px;
-}
-
-.cast--single {
-    display: block;
-}
-
-.nowrap {
-    white-space: nowrap;
 }

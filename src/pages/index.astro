@@ -2,34 +2,12 @@
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import portrait from '../assets/anna-may-wong-1924.jpg';
-// The venue asks for its logo on all marketing materials. Their file is white for dark
-// backgrounds; this is the same artwork in our ink colour with a transparent background.
-import venueLogo from '../assets/dont-tell-mama-logo.png';
 
-// Alphabetical by last name, so the list doesn't rank anyone.
-const cast = [
-  'Kai An Chee',
-  'Marina Kondo',
-  'Noi Nuria Maeshige',
-  'Bart Mather',
-  'Charles Romaine',
-  'Sam Tanabe',
-  'James Wong',
-  'Xiaoqing Zhang',
-];
-
-const ticketsUrl = 'https://shows.donttellmamanyc.com/show/yellow-frosted-willow-a-new-musical-in-concert/';
-const venueMapUrl = 'https://www.google.com/maps/search/?api=1&query=Don%27t+Tell+Mama+343+W+46th+St+New+York+NY';
 // Public domain in the US (published 1924); credited anyway.
 const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong_1924.jpg';
 ---
 
 <Layout title="Yellow Frosted Willow: The Anna May Wong Musical">
-  <header class="topbar label">
-    <span>In concert</span>
-    <span>Nov 23 · NYC</span>
-  </header>
-
   <div class="hero">
     <figure class="print">
       <Image
@@ -64,22 +42,6 @@ const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong
   </div>
 
   <main class="content">
-    <section class="section" aria-labelledby="concert">
-      <h2 id="concert" class="label label--accent">In concert · One night only</h2>
-      <p class="date">Mon, Nov. 23<br />7pm</p>
-      <Image class="venue-logo" src={venueLogo} alt="Don't Tell Mama" width={400} />
-      <!-- One labelled line per fact, matching the postcard and poster. -->
-      <dl class="details">
-        <dt>Where</dt>
-        <dd>Don't Tell Mama, Brick Room<br /><a href={venueMapUrl}>343 W. 46th St</a></dd>
-        <dt>Doors</dt>
-        <dd>6:15pm</dd>
-        <dt>Cover</dt>
-        <dd>$25 + $20 minimum (2 drinks), <span class="nowrap">cash only</span></dd>
-      </dl>
-      <a class="button details__button" href={ticketsUrl}>Get tickets</a>
-    </section>
-
     <section class="section" aria-labelledby="story">
       <h2 id="story" class="label label--accent">The story</h2>
       <p>
@@ -91,21 +53,6 @@ const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong
         Pigeonholed as the “dragon lady” or the “butterfly,” and shamed at home for how she portrays her culture, she
         searches for acceptance from Hollywood, the American public, and her own heritage.
       </p>
-    </section>
-
-    <section class="section" aria-labelledby="featuring">
-      <h2 id="featuring" class="label label--accent">Featuring</h2>
-      <ul class="cast">
-        {cast.map((name) => <li>{name}</li>)}
-      </ul>
-    </section>
-
-    <!-- Its own section, with her name set like the cast names, so the music director doesn't read as secondary. -->
-    <section class="section section--tight" aria-labelledby="music-director">
-      <h2 id="music-director" class="label label--accent">Music director &amp; pianist</h2>
-      <ul class="cast cast--single">
-        <li>Minhui Lee</li>
-      </ul>
     </section>
 
     <section class="section" aria-labelledby="listen">

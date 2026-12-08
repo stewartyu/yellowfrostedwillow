@@ -47,8 +47,6 @@ jobs:
           TEXTS: |
             黃柳霜
             The story
-            Featuring
-            Music director
             Listen
           PAGES: ""
         run: |
