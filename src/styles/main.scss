@@ -261,6 +261,27 @@ img {
     }
 }
 
+.cast {
+    margin-top: 12px;
+
+    list-style: none;
+
+    li {
+        padding: 6px 0;
+
+        font-family: $display;
+        font-size: 24px;
+    }
+}
+
+@media (min-width: $wide) {
+    .cast {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 32px;
+    }
+}
+
 .song {
     font-family: $display;
     font-size: 30px;
@@ -301,4 +322,13 @@ img {
     letter-spacing: .04em;
     text-transform: none;
     font-size: 13px;
+}
+
+/* "Music director & pianist" follows straight on from Featuring, so it sits closer. */
+.section.section--tight {
+    padding-top: 8px;
+}
+
+.cast--single {
+    display: block;
 }

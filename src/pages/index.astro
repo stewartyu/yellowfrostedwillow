@@ -3,6 +3,18 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import portrait from '../assets/anna-may-wong-1924.jpg';
 
+// Alphabetical by last name, so the list doesn't rank anyone.
+const cast = [
+  'Kai An Chee',
+  'Marina Kondo',
+  'Noi Nuria Maeshige',
+  'Bart Mather',
+  'Charles Romaine',
+  'Sam Tanabe',
+  'James Wong',
+  'Xiaoqing Zhang',
+];
+
 // Public domain in the US (published 1924); credited anyway.
 const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong_1924.jpg';
 ---
@@ -69,6 +81,21 @@ const portraitSourceUrl = 'https://commons.wikimedia.org/wiki/File:Anna_May_Wong
         src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2452864284&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&visual=false&color=%23a8192a"
       ></iframe>
       <p class="muted small">Noi Nuria Maeshige · Live at Don&rsquo;t Tell Mama, Nov. 23, 2026</p>
+    </section>
+
+    <section class="section" aria-labelledby="featuring">
+      <h2 id="featuring" class="label label--accent">Featuring</h2>
+      <ul class="cast">
+        {cast.map((name) => <li>{name}</li>)}
+      </ul>
+    </section>
+
+    <!-- Its own section, with her name set like the cast names, so the music director doesn't read as secondary. -->
+    <section class="section section--tight" aria-labelledby="music-director">
+      <h2 id="music-director" class="label label--accent">Music director &amp; pianist</h2>
+      <ul class="cast cast--single">
+        <li>Minhui Lee</li>
+      </ul>
     </section>
   </main>
 </Layout>
