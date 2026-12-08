@@ -28,7 +28,7 @@ The checks, read-only (report results, never change anything):
 
 1. **Page:** https://www.yellowfrostedwillow.com loads over HTTPS with the title
    "Yellow Frosted Willow: The Anna May Wong Musical", the 1924 photo of Anna May Wong, the
-   黃柳霜 name beside the title, and "The story", "Listen", "Featuring" and
+   黃柳霜 name beside the title, and "Listen", "The story", "Featuring" and
    "Music director & pianist" (Minhui Lee) sections. ("Listen" uses an embedded player, so it can look empty in fetched HTML; that's fine.)
 2. **Images and links:** run the site-check Python script stored in the "Daily website smoke
    test" scheduled task's prompt (read it with the `list_triggers` / `get_trigger` tools), saved
